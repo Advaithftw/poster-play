@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 848409ee8ba454f42a5ddff137688a27, type: 3}
+  m_Name: ReferenceImageLibrary
+  m_EditorClassIdentifier: 
+  m_GuidLow: 5606297049485365807
+  m_GuidHigh: 6765180132769878422
+  m_Images:
+  - m_SerializedGuid:
+      m_GuidLow: 5432840254449862787
+      m_GuidHigh: 6610050103235407235
+    m_SerializedTextureGuid:
+      m_GuidLow: 5329134191194167274
+      m_GuidHigh: 15679804721229860395
+    m_Size: {x: 0.1, y: 0.15}
+    m_SpecifySize: 1
+    m_Name: mi8poster
+    m_Texture: {fileID: 2800000, guid: da8457eae34f49f42b0e669c51db99d9, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5260919180000187652
+      m_GuidHigh: 16691003987728822
+    m_SerializedTextureGuid:
+      m_GuidLow: 17182596364596032675
+      m_GuidHigh: 7646802268054989370
+    m_Size: {x: 0.11997071, y: 0.15}
+    m_SpecifySize: 1
+    m_Name: duneposter
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 4942705417275643402
+      m_GuidHigh: 6775920051918693796
+    m_SerializedTextureGuid:
+      m_GuidLow: 2104391851332204160
+      m_GuidHigh: 7574848466783253850
+    m_Size: {x: 0.09475, y: 0.15}
+    m_SpecifySize: 1
+    m_Name: opposter
+    m_Texture: {fileID: 0}
